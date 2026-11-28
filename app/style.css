@@ -1,0 +1,194 @@
+:root {
+  --navy: #1b2a4a;
+  --red: #b3202c;
+  --gold: #c9a227;
+  --ink: #1c2430;
+  --muted: #5b6b7f;
+  --line: #d8dee8;
+  --paper: #f7f5f0;
+  --card: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 17px/1.6 system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 0 16px;
+}
+.topbar-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 14px 0;
+}
+.brand {
+  color: #fff;
+  font-weight: 800;
+  font-size: 20px;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+.brand span { color: var(--gold); }
+nav a {
+  color: #cdd6e4;
+  text-decoration: none;
+  margin-right: 16px;
+  font-size: 15px;
+}
+nav a:hover { color: #fff; text-decoration: underline; }
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 8px 16px 64px;
+}
+
+.kicker {
+  color: var(--red);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 13px;
+  margin: 24px 0 0;
+}
+h1 {
+  font-size: 40px;
+  line-height: 1.1;
+  margin: 8px 0 12px;
+  color: var(--navy);
+  font-family: Georgia, 'Times New Roman', serif;
+}
+h2 {
+  color: var(--navy);
+  font-size: 24px;
+  margin: 36px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 3px solid var(--gold);
+}
+.lede { font-size: 19px; color: #33405a; max-width: 720px; }
+.caption { color: var(--muted); font-size: 14px; margin-top: 6px; }
+a { color: #1d4f9c; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 20px 0;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--navy);
+  padding: 16px 18px;
+  border-radius: 4px;
+}
+.card .big {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--navy);
+  font-family: Georgia, serif;
+}
+.card .lbl { font-weight: 700; margin-top: 2px; }
+.card .note { color: var(--muted); font-size: 13px; }
+
+.chart {
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+.bar-row {
+  display: grid;
+  grid-template-columns: 220px 1fr 90px;
+  gap: 10px;
+  align-items: center;
+  margin: 8px 0;
+}
+.bar-label { font-weight: 600; }
+.bar-track {
+  background: #e6eaf0;
+  height: 18px;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.bar-fill { display: block; height: 100%; background: var(--navy); }
+.bar-value { text-align: right; font-weight: 700; color: var(--navy); }
+
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 15px;
+}
+.tbl th, .tbl td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.tbl th { background: var(--navy); color: #fff; cursor: pointer; }
+.tbl th.num, .tbl td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.tbl tr:hover td { background: #f0f3f8; }
+
+.updates { padding-left: 20px; }
+.updates li { margin-bottom: 10px; }
+
+.btn {
+  display: inline-block;
+  background: var(--red);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 700;
+  margin: 6px 8px 6px 0;
+}
+.btn:hover { background: #8f1822; }
+
+input[type="search"], select {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #fff;
+}
+input[type="search"] { width: 100%; max-width: 340px; }
+label { margin-right: 18px; font-weight: 600; }
+
+.sources {
+  margin-top: 44px;
+  padding: 18px 20px;
+  background: #eef1f6;
+  border-left: 4px solid var(--gold);
+  font-size: 14px;
+  color: #3c4a63;
+}
+.sources h2 { border: none; margin: 0 0 8px; font-size: 18px; }
+
+footer {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px 32px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  h1 { font-size: 30px; }
+  .grid { grid-template-columns: 1fr 1fr; }
+  .bar-row { grid-template-columns: 130px 1fr 70px; }
+  .tbl { display: block; overflow-x: auto; }
+  table { display: block; overflow-x: auto; }
+}
