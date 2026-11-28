@@ -26,7 +26,6 @@ function barRows(items, valueKey, format, maxValue) {
 }
 
 export function overview() {
-  const density = (country.population2025m * 1e6 / country.landSqKm).toFixed(1);
   const topStates = [...states].slice(0, 5);
   return `<p class="kicker">United States &middot; National statistics &middot; Updated November 2026</p>
 <h1>America in Numbers</h1>

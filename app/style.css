@@ -187,6 +187,8 @@ footer {
 
 @media (max-width: 700px) {
   h1 { font-size: 30px; }
+  .topbar-inner { gap: 8px; padding: 10px 0; }
+  nav a { margin-right: 10px; font-size: 14px; }
   .grid { grid-template-columns: 1fr 1fr; }
   .bar-row { grid-template-columns: 130px 1fr 70px; }
   .tbl { display: block; overflow-x: auto; }
